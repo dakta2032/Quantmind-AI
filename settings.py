@@ -1,7 +1,0 @@
-import os
-
-
-APP_NAME = "QUANTMIND AI"
-APP_VERSION = "0.1.0"
-DEFAULT_TIMEZONE = os.getenv("QUANTMIND_TIMEZONE", "Africa/Nairobi")
-LIVE_EXECUTION_ENABLED = False
