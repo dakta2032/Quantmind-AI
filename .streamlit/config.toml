@@ -1,1 +1,6 @@
+[server]
+headless = true
 
+[theme]
+base = "dark"
+primaryColor = "#60A5FA"
